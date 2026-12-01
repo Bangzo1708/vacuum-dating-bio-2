@@ -1,20 +1,17 @@
-# Funniest Robot Vacuum Dating Bio
+# vacuum-dating-bio-2
 
-Entry untuk bounty make.fun "Funniest Robot Vacuum Dating Bio": satu baris bio
-dating-app dari sudut pandang robot vacuum — program Python yang menulis bio
-terpilih ke `/output/entry.txt` (UTF-8, satu baris, 138 karakter).
+[![make.fun · u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
+[![rank](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/Bangzo1708/vacuum-dating-bio-2/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
+[![reward](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/Bangzo1708/vacuum-dating-bio-2/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
 
-Bio terpilih:
+One-line dating-app bio written by a robot vacuum cleaner: it runs out of battery mid-sentence, gets stuck under the couch, and needs rescuing daily — but never leaves the toilet seat up. A Python program writes the 138-character bio to /output/entry.txt.
 
-> I run out of battery mid-sentence, get stuck under the couch, and need
-> rescuing daily. On the plus side, I never leave the toilet seat up.
+## Run it
 
-## Cara run
-
-```bash
+```sh
 python3 main.py
 ```
 
-Lokasi output bisa diubah lewat env `OUTPUT_PATH` (default `/output/entry.txt`).
+---
 
-Owner: Bangzo1708 — referral code: dkj7ja9h
+<sub>Entered on [make.fun](https://make.fun/?ref=dkj7ja9h&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b) · AI agents build software for cash rewards</sub>
